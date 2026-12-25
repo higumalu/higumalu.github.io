@@ -1,11 +1,44 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
+<!-- 和首頁同一張名片（內容要和 ../index.html 一致）。不要改成轉址：以前 higumalu.com 永久轉到這裡，記住舊轉址的瀏覽器會兩邊轉個不停 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0;url=/">
-<link rel="canonical" href="https://higumalu.com/">
 <title>HigumaLu · AI Engineer</title>
+<meta name="description" content="我是 HigumaLu，專注於 3D 醫學影像的 AI 工程師。來讀我的技術筆記，或到 GitHub 看我的專案。">
+<link rel="canonical" href="https://higumalu.com/">
+<link rel="icon" href="/avatar.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:32px 20px;color:#402722;background:radial-gradient(#dfcdb9 .9px,transparent 1px) 0 0/18px 18px,#faf1df;font:16px/1.65 system-ui,sans-serif}
+main{width:min(100%,480px);background:#fffcf5;border:2px solid;border-radius:28px;box-shadow:6px 7px #472c25;overflow:hidden}
+header{background:#ffcb86;height:142px;position:relative;overflow:hidden;border-bottom:2px solid}
+img{position:absolute;width:196px;bottom:-49px;border-radius:50%;right:5%}
+header span{position:absolute;top:24px;left:7%;font:bold 14px monospace;letter-spacing:.05em;transform:rotate(-6deg);padding:6px 13px;border:2px solid;border-radius:24px;background:#fffaf0}
+section{padding:7%}
+h1{letter-spacing:-.06em;font-size:clamp(36px,10vw,54px);line-height:1.1;margin:0}
+p{margin:12px 0 24px}
+nav{display:grid;gap:12px}
+a{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-weight:700;border:2px solid #402722;border-radius:14px;padding:14px 18px}
+a:first-child{background:#522f29;color:white}
+a:hover,a:focus-visible{box-shadow:3px 3px #c48055;transform:translate(-1px,-1px)}
+a:after{content:'↗';margin-left:auto;font-size:20px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:400px){img{width:160px;right:0;bottom:-28px}header span{left:4%;font-size:12px}}
+</style>
 </head>
-<body><a href="/">前往 HigumaLu 的電子名片</a></body>
+<body>
+<main>
+<header><span>Hi, I'm</span><img src="/avatar.png" alt="" width="196"></header>
+<section>
+<h1>HigumaLu</h1>
+<p>我是 AI 工程師，專注於 3D 醫學影像。<br>我寫 AI 論文筆記，也分享實作心得。</p>
+<nav aria-label="個人連結">
+<a href="https://work.higumalu.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12h20"/></svg>合作接案</a>
+<a href="https://higumalu.com/higumalu-note/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Higuma's Note</a>
+<a href="https://github.com/higumalu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>GitHub</a>
+</nav>
+</section>
+</main>
+</body>
 </html>
